@@ -9,6 +9,7 @@ controller\UserHomeController.class
 filter\AuthFilter.class
 service\ICategoryService.class
 util\JPAUtil.class
+controller\CategoryController.class
 model\Category.class
 controller\AdminHomeController.class
 controller\AuthController.class

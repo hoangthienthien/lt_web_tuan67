@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemesh>
+    <!-- mapping: trang mặc định sử dụng /decorators/web.jsp -->
+    <mapping path="/*" decorator="/decorators/web.jsp"/>
+    <mapping path="/admin/*" decorator="/decorators/admin.jsp"/>
+    <mapping path="/manager/*" decorator="/decorators/manager.jsp"/>
+    <mapping path="/user/*" decorator="/decorators/user.jsp"/>
+
+    <!-- exclude static resources -->
+    <mapping path="/api*" exclude="true"/>
+    <mapping path="/images/*" exclude="true"/>
+    <mapping path="/resources/*" exclude="true"/>
+    <mapping path="/uploads/*" exclude="true"/>
+</sitemesh>
